@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://b5iox3ddbjf7c"]
+
+[ext_resource type="Script" uid="uid://b50pabvgcnw6m" path="res://Spikes.cs" id="1_0e8g1"]
+[ext_resource type="Texture2D" uid="uid://iqbwvgfoesrn" path="res://Assets/Sprites/Sprites/tile-set-world.png" id="1_s0g1x"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s0g1x"]
+size = Vector2(12, 18)
+
+[node name="Spikes" type="Area2D"]
+collision_layer = 2
+script = ExtResource("1_0e8g1")
+
+[node name="TileSetWorld" type="Sprite2D" parent="."]
+position = Vector2(-6.1035156e-05, -3)
+scale = Vector2(0.9285702, 1.2499994)
+texture = ExtResource("1_s0g1x")
+region_enabled = true
+region_rect = Rect2(16.410648, 46.077248, 14.568558, 18.345589)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_s0g1x")

@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://c2gyostuukvdu"]
+
+[ext_resource type="Texture2D" uid="uid://b24kewieptbjs" path="res://Assets/Sprites/Sprites/BackgroundImage.png" id="1_oabld"]
+
+[node name="Background" type="ParallaxBackground"]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer"]
+position = Vector2(33.385796, 68.303474)
+scale = Vector2(0.30282223, 0.2492245)
+texture = ExtResource("1_oabld")
+offset = Vector2(-72.495575, 245.96085)
