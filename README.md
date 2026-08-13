@@ -32,14 +32,10 @@ A small 2D platformer prototype built with Godot and C#. Dodge spikes, practice 
 
 ## Project structure
 
-- `Scenes/` — game, player, and background scenes
-- `Scripts/` — player behavior and animation setup
-- `Assets/` — level, character, and background art
+- `Scenes/` â€” game, player, and background scenes
+- `Scripts/` â€” player behavior and animation setup
+- `Assets/` â€” level, character, and background art
 
 ## Assets and credits
 
 This project includes third-party visual assets in `Assets/`. Before publishing beyond coursework or personal use, replace this section with each asset's original source URL and license, and confirm redistribution is permitted. The current files do not include license or attribution metadata.
-
-## Screenshot
-
-Add a gameplay screenshot or short GIF here before sharing this as a portfolio project.
